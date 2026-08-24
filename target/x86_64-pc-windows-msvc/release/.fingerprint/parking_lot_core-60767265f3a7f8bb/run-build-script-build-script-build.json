@@ -1,0 +1,1 @@
+{"rustc":6313536168557467772,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[6545091685033313457,"build_script_build",false,4740402939172886809]],"local":[{"RerunIfChanged":{"output":"x86_64-pc-windows-msvc\\release\\build\\parking_lot_core-60767265f3a7f8bb\\output","paths":["build.rs"]}}],"rustflags":[],"config":0,"compile_kind":0}

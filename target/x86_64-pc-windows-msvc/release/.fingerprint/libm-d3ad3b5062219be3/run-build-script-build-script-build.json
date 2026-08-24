@@ -1,0 +1,1 @@
+{"rustc":6313536168557467772,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[8471564120405487369,"build_script_build",false,16752045983495036684]],"local":[{"RerunIfChanged":{"output":"x86_64-pc-windows-msvc\\release\\build\\libm-d3ad3b5062219be3\\output","paths":["build.rs","configure.rs"]}}],"rustflags":[],"config":0,"compile_kind":0}

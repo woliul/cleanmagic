@@ -1,0 +1,58 @@
+# CleanMagic - License
+
+## MIT License
+
+Copyright (c) 2024 CleanMagic Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+## Disclaimer
+
+CleanMagic is provided "as-is" without warranty of any kind. While we take
+precautions to prevent data loss:
+
+1. **Data Loss Risk**: Deleted files may not always be recoverable
+2. **System Changes**: This software modifies your system configuration
+3. **Backups**: Always maintain regular backups of important data
+4. **Use at Your Own Risk**: Users are responsible for their own data
+5. **No Liability**: Authors are not responsible for any damages or data loss
+
+## Third-Party Licenses
+
+This project uses the following open-source libraries:
+
+- **egui** - Dual licensed MIT / Apache 2.0
+- **eframe** - MIT / Apache 2.0
+- **tokio** - MIT
+- **serde** - MIT / Apache 2.0
+- **windows** - MIT / Apache 2.0
+- **walkdir** - Unlicense / MIT
+- **anyhow** - MIT / Apache 2.0
+- **log** - MIT / Apache 2.0
+
+For complete third-party license information, see Cargo.toml dependencies.
+
+## Contributing
+
+By contributing to CleanMagic, you agree that your contributions will be
+licensed under the MIT License.
+
+---
+
+For questions about licensing, please contact: support@cleanmagic.io

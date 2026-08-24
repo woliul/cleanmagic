@@ -1,0 +1,60 @@
+[package]
+name = "cleanmagic"
+version = "1.0.0"
+edition = "2021"
+authors = ["System Cleaner Team"]
+description = "A professional Windows system and application cleaner"
+
+[dependencies]
+# UI Framework
+egui = "0.24"
+eframe = { version = "0.24", features = ["default"] }
+
+# Windows Registry
+winreg = "0.51"
+winapi = { version = "0.3", features = ["winuser", "windef", "winbase"] }
+
+# Async runtime
+tokio = { version = "1.35", features = ["full"] }
+
+# File system operations
+walkdir = "2.4"
+tempfile = "3.8"
+
+# Data serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+toml = "0.8"
+
+# Logging
+log = "0.4"
+env_logger = "0.11"
+tracing = "0.1"
+tracing-subscriber = "0.3"
+
+# Utilities
+regex = "1.10"
+uuid = { version = "1.6", features = ["v4"] }
+chrono = { version = "0.4", features = ["serde"] }
+humansize = "2.1"
+clap = { version = "4.4", features = ["derive"] }
+dirs = "5.0"
+
+# Progress tracking
+indicatif = "0.17"
+
+# Error handling
+anyhow = "1.0"
+thiserror = "1.0"
+
+[dev-dependencies]
+tempfile = "3.8"
+
+[[bin]]
+name = "cleanmagic"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
